@@ -1,1 +1,1 @@
-# COSC 204 Data Structure & Algorithms
+**COSC 204 Data Structure & Algorithms**
