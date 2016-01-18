@@ -1,1 +1,1 @@
-COSC 445/CTEC 445 Fundamentals of Cryptography and Applications
+COSC 445/COSC 465 Fundamentals of Cryptography and Applications
