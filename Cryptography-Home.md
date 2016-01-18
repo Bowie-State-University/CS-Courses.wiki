@@ -2,6 +2,6 @@
 
 ***
 
-[Course PPTs](https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC402_545_Software_OS_Security)
+[Course PPTs](https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC445_645_Fundamentals%20of%20Cryptography%20and%20Applications)
 
 ***
