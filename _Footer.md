@@ -1,1 +1,1 @@
-Dr. Frank Xu, Bowie State University
+Course Information, Dr. Frank Xu, Bowie State University
