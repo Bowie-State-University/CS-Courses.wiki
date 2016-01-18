@@ -1,7 +1,7 @@
 **COSC 204 Data Structure & Algorithms**
 
 ***
-[Course PPS](https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC214_Data_Structure)
+[Course PPTs](https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC214_Data_Structure)
 
 ***
 
