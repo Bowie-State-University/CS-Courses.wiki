@@ -6,4 +6,4 @@
 ***
 
 Project 1:  Big O
-[Install Eclipse c++](https://www.youtube.com/watch?v=KfKvDIrabUw)
+* [Install Eclipse c++](https://www.youtube.com/watch?v=KfKvDIrabUw)
