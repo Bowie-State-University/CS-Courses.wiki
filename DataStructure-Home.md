@@ -5,4 +5,5 @@
 
 ***
 
-Project 1: Due date
+Project 1:  Big O
+[Install Eclipse c++](https://www.youtube.com/watch?v=KfKvDIrabUw)
