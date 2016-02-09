@@ -13,7 +13,7 @@ Project 2: Linked List
 
 > 
     'nodeType* buildListBackward();' //add elements to the end of the a linkedlist
-* void print(); //print the linkedList
+    ' void print();' //print the linkedList
 * bool search(int searchItem) //search an item
 * void deleteNode(int deleteItem); //delete an item
 < 
