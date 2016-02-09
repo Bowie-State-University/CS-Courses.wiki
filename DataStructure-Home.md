@@ -11,7 +11,7 @@ Project 1:  Big O
 Project 2: Linked List
 * **Implementing a linked list with following functions. See page 278 for an example.**
 
-`    nodeType* buildListBackward(); //add elements to the end of the a linkedlist`
+> nodeType* buildListBackward(); //add elements to the end of the a linkedlist
     `void print(); //print the linkedList`
     `bool search(int searchItem) //search an item`
     `void deleteNode(int deleteItem); //delete an item`
