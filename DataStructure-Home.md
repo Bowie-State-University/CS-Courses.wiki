@@ -9,7 +9,6 @@ Project 1:  Big O
 * [Install Eclipse c++](https://www.youtube.com/watch?v=KfKvDIrabUw)
 
 Project 2: Linked List
-
 * **Implementing a linked list with following functions. See page 278 for an example.**
 * nodeType* buildListBackward(); //add elements to the end of the a linkedlist
 * void print(); //print the linkedList
