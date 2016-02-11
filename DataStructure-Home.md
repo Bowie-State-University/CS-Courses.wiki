@@ -14,7 +14,7 @@ Project 1:  Big O
 * Part 1 Submission
    * Source code
    * test cases with screenshots.
-* part 2 submission (option Word Format)
+* part 2 submission (optional Word Format)
 
 Project 2: Linked List
 * **Implementing a linked list with following functions. See page 278 for an example.**
