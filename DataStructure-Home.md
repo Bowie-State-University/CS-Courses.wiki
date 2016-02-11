@@ -12,8 +12,8 @@ Project 1:  Big O
 * Create a personType object in main. The project source code can be find [here](https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC214_Data_Structure/projects/Ch01_BigO)
 
 * Part 1 Submission
-1. Source code
-1. test cases with screenshots.
+   Source code
+   test cases with screenshots.
 * part 2 submission (option Word Format)
 
 Project 2: Linked List
