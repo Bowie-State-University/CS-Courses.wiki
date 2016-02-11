@@ -11,10 +11,10 @@ Project 1:  Big O
 
 https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC214_Data_Structure/projects/Ch01_BigO
 
-Part 1 Submission
+* Part 1 Submission
 1. Source code
 2. test cases with screenshots.
-part 2 submission (option)
+* part 2 submission (option)
 Word Format
 
 Project 2: Linked List
