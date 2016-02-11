@@ -9,7 +9,7 @@ Project 1:  Big O
 * [Install Eclipse c++ on Window](https://www.youtube.com/watch?v=KfKvDIrabUw)
 * [Install Eclipse c++ on Mac](http://www.macobserver.com/tmo/article/write_c_c_on_mac_with_eclipse_no_xcode)
 
-https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC214_Data_Structure/projects/Ch01_BigO
+* Create a personType object in main. The project source code can be find [here](https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC214_Data_Structure/projects/Ch01_BigO)
 
 * Part 1 Submission
 1. Source code
