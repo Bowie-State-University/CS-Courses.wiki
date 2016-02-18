@@ -29,7 +29,7 @@ Project 3 (Lab): LinkedList with class
 >
     class linkedList{
       public:
-        nodeType* buildListBackward(int element); //add elements to the end of the a linkedlist
+        nodeType* addNode(int element); //add elements to the end of the a linkedlist
         void print(); //print the linkedList
         bool search(int searchItem) //search an item
         void deleteNode(int deleteItem); //delete an item
