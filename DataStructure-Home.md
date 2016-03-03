@@ -44,6 +44,16 @@ Project 5 (Lab and homework): Implement stack with an array
 
 test case: empty stack, full stack, half-full stack
 
+example: to test the function isFull(). Assume the max size of the stack is 100. Here is the list of the test cases
+
+1. before push(), isFull() =F
+1. push (1) isFull() =F
+1. push (2) isFull() =F
+1. ...
+1. ...
+1. push (100) isFull() =T
+1. push (101) isFull() =T
+
 >
     class myStack{
       public:
