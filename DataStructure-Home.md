@@ -44,50 +44,49 @@ Project 5 (Lab and homework): LinkedList with class (see linkedList source code)
       void initializeStack();
       //Function to initialize the stack to an empty state.
       //Postcondition: stackTop = 0;
-
+      
       bool isEmptyStack();
       //Function to determine whether the stack is empty.
       //Postcondition: Returns true if the stack is empty,
       //    otherwise returns false.
-
+      
       bool isFullStack();
       //Function to determine whether the stack is full.
       //Postcondition: Returns true if the stack is full,
       //    otherwise returns false.
-
+      
       void push(int);
       //Function to add newItem to the stack.
       //Precondition: The stack exists and is not full.
       //Postcondition: The stack is changed and newItem is
       //    added to the top of the stack.
-
+      
       int top() const;
       //Function to return the top element of the stack.
       //Precondition: The stack exists and is not empty.
       //Postcondition: If the stack is empty, the program 
       //    terminates; otherwise, the top element of the stack
       //    is returned.
-
+      
       void pop();
       //Function to remove the top element of the stack.
       //Precondition: The stack exists and is not empty.
       //Postcondition: The stack is changed and the top element is
       //    removed from the stack.
-
-
+      
       stackType(int stackSize = 100); 
       //Constructor
       //Create an array of the size stackSize to hold 
       //the stack elements. The default stack size is 100.
       //Postcondition: The variable list contains the base address 
       //   of the array, stackTop = 0, and maxStackSize = stackSize
-
+      
       ~stackType(); 
       //Destructor
       //Remove all the elements from the stack.
       //Postcondition: The array (list) holding the stack 
       //    elements is deleted.
-
+      
       private:
         int maxStackSize; //variable to store the maximum stack size
         int stackTop;     //variable to point to the top of the stack
