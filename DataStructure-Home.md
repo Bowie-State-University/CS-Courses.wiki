@@ -38,8 +38,11 @@ Project 3 (Lab): LinkedList with class
 Project 4 (Homework): Recursive functions
 
 Project 5 (Lab and homework): LinkedList with class (see linkedList source code)
+myStack.h
+myStack.cpp
+myStackMain.cpp
 >
-    class stack{
+    class myStack{
       public:
       void initializeStack();
       //Function to initialize the stack to an empty state.
@@ -86,7 +89,11 @@ Project 5 (Lab and homework): LinkedList with class (see linkedList source code)
       //
       // void print();
       // print each element
-      //      
+      // 
+      // int search(int element);
+      // the 1-based position from the top of the stack where the object is located; 
+      // the return value -1 indicates that the object is not on the stack.
+      // the topmost item on the stack is considered to be at distance 1.
       ~stackType(); 
       //Destructor
       //Remove all the elements from the stack.
