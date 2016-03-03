@@ -42,6 +42,8 @@ Project 5 (Lab and homework): Implement stack with an array
 * myStack.cpp
 * myStackMain.cpp
 
+test case: empty stack, full stack, half-full stack
+
 >
     class myStack{
       public:
@@ -86,7 +88,7 @@ Project 5 (Lab and homework): Implement stack with an array
       //   of the array, stackTop = 0, and maxStackSize = stackSize
       //  
       int size();
-      // return the size of the stack
+      // return the number of the elements in the stack
       //
       void print();
       // print each element
