@@ -25,7 +25,7 @@ Project 2: Linked List
     bool search(int searchItem) //search an item
     void deleteNode(int deleteItem); //delete an item
 
-Project 3 (Lab): LinkedList with class
+Project 3 (Lab): LinkedList with class (see linkedList source code)
 >
     class linkedList{
       public:
@@ -37,10 +37,10 @@ Project 3 (Lab): LinkedList with class
  
 Project 4 (Homework): Recursive functions
 
-Project 5 (Lab and homework): LinkedList with class (see linkedList source code)
-myStack.h
-myStack.cpp
-myStackMain.cpp
+Project 5 (Lab and homework): Implement stack with an array
+* myStack.h
+* myStack.cpp
+* myStackMain.cpp
 >
     class myStack{
       public:
@@ -105,4 +105,3 @@ myStackMain.cpp
         int stackTop;     //variable to point to the top of the stack
         int *list; //pointer to the array that holds the stack elements
       };
-
