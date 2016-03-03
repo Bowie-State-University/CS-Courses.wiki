@@ -95,7 +95,7 @@ test case: empty stack, full stack, half-full stack
       //
       void print();
       // print each element
-      // **
+      // 
       int search(int element);
       // the 1-based position from the top of the stack where the object is located; 
       // the return value -1 indicates that the object is not on the stack.
