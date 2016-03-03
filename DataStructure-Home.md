@@ -87,25 +87,25 @@ test case: empty stack, full stack, half-full stack
       //Postcondition: The variable list contains the base address 
       //   of the array, stackTop = 0, and maxStackSize = stackSize
       //  
-     ** int size();**
-      **// return the number of the elements in the stack**
-      **//**
-      **void reverse(myStack &otherStack);**
-      **// return the number of the elements in the stack**
-      **//**
-      **void print();**
-      **// print each element**
-      **// **
-      **int search(int element);**
-      **// the 1-based position from the top of the stack where the object is located; **
-      **// the return value -1 indicates that the object is not on the stack.**
-      **// the topmost item on the stack is considered to be at distance 1.**
-      **~stackType(); **
-      **//Destructor**
-      **//Remove all the elements from the stack.**
-      **//Postcondition: The array (list) holding the stack **
-      **//    elements is deleted.**
-      **//      **
+      int size();
+      // return the number of the elements in the stack
+      //
+      void reverse(myStack &otherStack);
+      // return the number of the elements in the stack
+      //
+      void print();
+      // print each element
+      // **
+      int search(int element);
+      // the 1-based position from the top of the stack where the object is located; 
+      // the return value -1 indicates that the object is not on the stack.
+      // the topmost item on the stack is considered to be at distance 1.
+      ~stackType(); 
+      //Destructor
+      //Remove all the elements from the stack.
+      //Postcondition: The array (list) holding the stack 
+      //    elements is deleted.
+      //      
       private:
         int maxStackSize; //variable to store the maximum stack size
         int stackTop;     //variable to point to the top of the stack
