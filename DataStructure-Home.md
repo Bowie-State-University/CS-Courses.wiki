@@ -88,8 +88,8 @@ Project 5 (Lab and homework): LinkedList with class (see linkedList source code)
       //Postcondition: The array (list) holding the stack 
       //    elements is deleted.
 
-    private:
-    int maxStackSize; //variable to store the maximum stack size
-    int stackTop;     //variable to point to the top of the stack
-    int *list; //pointer to the array that holds the stack elements
-    };
+      private:
+        int maxStackSize; //variable to store the maximum stack size
+        int stackTop;     //variable to point to the top of the stack
+        int *list; //pointer to the array that holds the stack elements
+      };
