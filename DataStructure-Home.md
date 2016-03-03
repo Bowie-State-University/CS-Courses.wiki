@@ -90,6 +90,9 @@ test case: empty stack, full stack, half-full stack
       int size();
       // return the number of the elements in the stack
       //
+      void reverse(myStack &otherStack);
+      // return the number of the elements in the stack
+      //
       void print();
       // print each element
       // 
