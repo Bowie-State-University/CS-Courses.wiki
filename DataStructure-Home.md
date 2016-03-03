@@ -84,13 +84,13 @@ myStackMain.cpp
       //Postcondition: The variable list contains the base address 
       //   of the array, stackTop = 0, and maxStackSize = stackSize
       //  
-      // int size();
+      int size();
       // return the size of the stack
       //
-      // void print();
+      void print();
       // print each element
       // 
-      // int search(int element);
+      int search(int element);
       // the 1-based position from the top of the stack where the object is located; 
       // the return value -1 indicates that the object is not on the stack.
       // the topmost item on the stack is considered to be at distance 1.
