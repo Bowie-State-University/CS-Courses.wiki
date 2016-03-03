@@ -44,7 +44,6 @@ Project 5 (Lab and homework): LinkedList with class (see linkedList source code)
       void initializeStack();
       //Function to initialize the stack to an empty state.
       //Postcondition: stackTop = 0;
-      
       bool isEmptyStack();
       //Function to determine whether the stack is empty.
       //Postcondition: Returns true if the stack is empty,
