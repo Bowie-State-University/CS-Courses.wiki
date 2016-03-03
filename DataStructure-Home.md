@@ -80,6 +80,12 @@ Project 5 (Lab and homework): LinkedList with class (see linkedList source code)
       //the stack elements. The default stack size is 100.
       //Postcondition: The variable list contains the base address 
       //   of the array, stackTop = 0, and maxStackSize = stackSize
+      //  
+      // int size();
+      // return the size of the stack
+      //
+      // void print();
+      // print each element
       //      
       ~stackType(); 
       //Destructor
@@ -92,3 +98,4 @@ Project 5 (Lab and homework): LinkedList with class (see linkedList source code)
         int stackTop;     //variable to point to the top of the stack
         int *list; //pointer to the array that holds the stack elements
       };
+
