@@ -205,6 +205,6 @@ example: to test the function isFull(). Assume the max size of the stack is 100.
         nodeType<int> *stackTop;     //variable to point to the top of the stack
       };
 
-Project 6 (Lab and homework): Pick up a file from Github (https://github.com/Bowie-State-University/ReadablilityCaculate/tree/master/inputs).  Create a list of word-abbreviation pair from the file by manually checking the each row using a queue.
+Project 6 (Lab and homework): Pick up a file from Github (https://github.com/Bowie-State-University/ReadablilityCaculate/tree/master/inputs).  Create a list of word-abbreviation pair from the file by manually checking the each row using a queue. Count the number of the abbreviation in the file.
 
 https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC214_Data_Structure/Source%20Code/Chapter%208%20Source%20Code/Ch8_QueueAsArray.
