@@ -4,3 +4,4 @@
 * [LSI paper](https://people.cs.umass.edu/~wallach/courses/s11/cmpsci791ss/readings/steyvers06probabilistic.pdf)
 * [LSA PPT](http://www.jaist.ac.jp/~bao/Writings/TopicModeling2.pdf)
 * [Text Mining Tools](https://www.quora.com/Natural-Language-Processing/What-are-the-most-effective-open-source-topic-analysis-tools-for-text)
+* [online word similarity tool] (http://swoogle.umbc.edu/SimService/GetSimilarity)
