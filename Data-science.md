@@ -4,7 +4,7 @@
 * [LSI paper](https://people.cs.umass.edu/~wallach/courses/s11/cmpsci791ss/readings/steyvers06probabilistic.pdf)
 * [LSA PPT](http://www.jaist.ac.jp/~bao/Writings/TopicModeling2.pdf)
 * [Text Mining Tools](https://www.quora.com/Natural-Language-Processing/What-are-the-most-effective-open-source-topic-analysis-tools-for-text)
-* [online word similarity tool] (http://swoogle.umbc.edu/SimService/GetSimilarity)
+* [UMBC online word similarity tool] (http://swoogle.umbc.edu/SimService/) [Paper](http://ebiquity.umbc.edu/_file_directory_/papers/674.pdf)
 * [Similarity relation](http://cogprints.org/5098/1/NRC-48775.pdf)
 * [word2vec tutorial] (http://www-personal.umich.edu/~ronxin/pdf/w2vexp.pdf)
 * [word2vec in C] (https://code.google.com/archive/p/word2vec/)
