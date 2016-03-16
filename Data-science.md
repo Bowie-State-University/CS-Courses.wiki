@@ -6,3 +6,6 @@
 * [Text Mining Tools](https://www.quora.com/Natural-Language-Processing/What-are-the-most-effective-open-source-topic-analysis-tools-for-text)
 * [online word similarity tool] (http://swoogle.umbc.edu/SimService/GetSimilarity)
 * [Similarity relation](http://cogprints.org/5098/1/NRC-48775.pdf)
+* [word2vec tutorial] (http://www-personal.umich.edu/~ronxin/pdf/w2vexp.pdf)
+* [word2vec in C] (https://code.google.com/archive/p/word2vec/)
+* [Gensim word2vec python](http://rare-technologies.com/deep-learning-with-word2vec-and-gensim/)
