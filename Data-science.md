@@ -9,3 +9,4 @@
 * [word2vec tutorial] (http://www-personal.umich.edu/~ronxin/pdf/w2vexp.pdf)
 * [word2vec in C] (https://code.google.com/archive/p/word2vec/)
 * [Gensim word2vec python](http://rare-technologies.com/deep-learning-with-word2vec-and-gensim/)
+* [Vector Space Models of Meaning: Tutorial](https://www.cs.ox.ac.uk/files/6605/aclVectorTutorial.pdf)
