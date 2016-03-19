@@ -1,5 +1,5 @@
 * http://ipython.org/news.html
-* [Text Analytics - Latent Semantic Analysis](https://www.youtube.com/watch?v=BJ0MnawUpaU)
+* [Text Analytics - Latent Semantic Analysis](https://www.youtube.com/watch?v=BJ0MnawUpaU) 
 * [Latent Semantic Indexing (LSI) An Example](http://www1.se.cuhk.edu.hk/~seem5680/lecture/LSI-Eg.pdf)
 * [LSI paper](https://people.cs.umass.edu/~wallach/courses/s11/cmpsci791ss/readings/steyvers06probabilistic.pdf)
 * [LSA PPT](http://www.jaist.ac.jp/~bao/Writings/TopicModeling2.pdf)
@@ -10,3 +10,4 @@
 * [word2vec in C] (https://code.google.com/archive/p/word2vec/)
 * [Gensim word2vec python](http://rare-technologies.com/deep-learning-with-word2vec-and-gensim/)
 * [Vector Space Models of Meaning: Tutorial](https://www.cs.ox.ac.uk/files/6605/aclVectorTutorial.pdf)
+* [Singular_Value_Decomposition](https://www.ling.ohio-state.edu/~kbaker/pubs/Singular_Value_Decomposition_Tutorial.pdf)
