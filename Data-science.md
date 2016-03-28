@@ -12,3 +12,4 @@
 * [Vector Space Models of Meaning: Tutorial](https://www.cs.ox.ac.uk/files/6605/aclVectorTutorial.pdf)
 * [Singular_Value_Decomposition](https://www.ling.ohio-state.edu/~kbaker/pubs/Singular_Value_Decomposition_Tutorial.pdf)
 * [Singular_Value_Decomposition-Utah](https://www.cs.utah.edu/~jeffp/teaching/cs5955/L15-SVD.pdf)
+* [LSI example] (http://www.puffinwarellc.com/index.php/news-and-articles/articles/33-latent-semantic-analysis-tutorial.html?start=2)
