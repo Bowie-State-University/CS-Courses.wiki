@@ -15,3 +15,19 @@ lrvmnir bpr sumvbwvr jx bpr lmiwv yjeryrkbi jx qmbm wi bpr xjvni mkd ymibrut jx 
 * Project 2
 
 [Security library](http://www.java2s.com/Tutorial/Java/0490__Security/Catalog0490__Security.htm)
+
+
+** Final team project **
+
+https://www.owasp.org/index.php/Category:Java#tab=Related_3rd_Party_Projects
+http://www.crypto-textbook.com/
+
+Pick one of the tools for demo. The demo needs to include
+* stream shift
+* DES
+* AES
+* RSA
+* Digital signature
+* Hashing
+* MAC
+
