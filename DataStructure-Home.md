@@ -210,4 +210,6 @@ Project 7 (Lab and homework): Pick up a file from Github (https://github.com/Bow
 https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC214_Data_Structure/Source%20Code/Chapter%208%20Source%20Code/Ch8_QueueAsArray.
 
 Project 8: Hash code
-*https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC214_Data_Structure/projects/Ch9_ProgExercise7
+* https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC214_Data_Structure/projects/Ch9_ProgExercise7
+* Implement functions in the header file.
+* Test it with the main function
