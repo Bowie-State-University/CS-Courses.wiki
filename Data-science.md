@@ -1,3 +1,4 @@
+* [Word Segmentation video](https://www.youtube.com/watch?v=WepWFGxiwRs)
 * [Word Segmentation](http://www.cs.toronto.edu/~jepson/csc373/tutNotes/tutEx_DP2_Soln.pdf)
 * [spelling check](https://engineerbyday.wordpress.com/2012/02/05/how-spell-checkers-work-part-2/)
 * http://ipython.org/news.html
