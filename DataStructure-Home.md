@@ -219,6 +219,8 @@ Project 9: selectionSortLinked
 * Implement two functions
 
 >
+
+        template<class elemType>        
         void unorderedLinkedList<elemType>::selectionSortLinked(nodeType<elemType>* &head)
  	{
  	//add your code here
