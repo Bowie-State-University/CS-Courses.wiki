@@ -213,3 +213,22 @@ Project 8: Hash code
 * https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC214_Data_Structure/projects/Ch9_ProgExercise7
 * Implement functions in the header file.
 * Test it with the main function
+
+Project 9: selectionSortLinked
+* [source code] (https://github.com/Bowie-State-University/CS-Courses/tree/master/COSC214_Data_Structure/projects/Ch10_ProgExercise1)
+* Implement two functions
+
+>
+        void unorderedLinkedList<elemType>::selectionSortLinked(nodeType<elemType>* &head)
+ 	{
+ 	//add your code here
+ 	//you need to use the method unorderedLinkedList
+ 	}
+ 	 
+ 	template<class elemType>
+ 	void unorderedLinkedList<elemType>::minLocation
+ 	(nodeType<elemType>* &trailSmall,
+ 	nodeType<elemType>* &small)
+ 	{
+ 	//add your code here
+ 	}
